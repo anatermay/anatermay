@@ -4,23 +4,23 @@
 
 # Ana Ternero Mayorga
 
-**42 Málaga Graduate · Aspiring Frontend Developer · Web Development**
+**42 Málaga Student · Aspiring Creative Technologist · Software Development**
 
-I'm a software development graduate of **42 Málaga**, building my path towards frontend development. I enjoy solving problems, learning by building, and turning ideas into clear, usable interfaces.
+I'm studying software development at **42 Málaga**, where I learn through hands-on projects, peer-to-peer collaboration and continuous problem-solving. I'm building a professional path in software development with an interest in creative technology and practical digital products.
 
-My training at 42 gave me a practical foundation in C, algorithms, Linux, Git and peer-to-peer learning. I'm now focusing on web development and strengthening my frontend skills through personal projects.
+My training has given me practical experience with C, algorithms, Linux, Git and collaborative learning. I'm currently expanding my web and mobile development skills through projects.
 
 ## Current Focus
 
-- Frontend development and responsive interfaces
-- HTML, CSS and JavaScript
-- React and TypeScript
-- UI implementation and usability
-- Writing maintainable code and documenting decisions
+- Web and mobile development through project-based learning
+- HTML, CSS, JavaScript and TypeScript
+- React and responsive interfaces
+- UI implementation, accessibility and usability
+- Maintainable code, testing and technical documentation
 
 ## Background
 
-- **42 Málaga graduate** — project-based, peer-to-peer software development training
+- **42 Málaga student** — project-based, peer-to-peer software development training
 - **Former Sensei at 42 Málaga Fundación Telefónica** — supported other students with technical questions, project work and collaborative learning
 - **Programming foundations** — C, algorithms, data structures, Linux, shell scripting and Git
 
