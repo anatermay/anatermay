@@ -26,11 +26,6 @@ My training at 42 gave me a practical foundation in C, algorithms, Linux, Git an
 
 ## Selected Work
 
-### [TaskFlow — Mini Task Manager](https://github.com/anatermay/TaskFlow-Mini-gestor-de-tareas)
-**React · TypeScript · Vite**
-
-A frontend project in development. The goal is to build a simple task manager while practising component design, state management, filtering and responsive UI.
-
 ### [42 Málaga Projects](https://github.com/anatermay/42_malaga_)
 A collection of projects from my training at 42 Málaga, covering programming fundamentals, algorithms and systems programming.
 
